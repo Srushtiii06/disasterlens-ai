@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #050b18;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(14, 165, 233, 0.11), transparent 60%),
+      radial-gradient(ellipse 60% 45% at 90% 10%, rgba(37, 99, 235, 0.09), transparent 55%);
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a1428;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1c325e;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #27437a;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-slate-800/80 bg-navy-900/75 backdrop-blur-md shadow-[0_8px_30px_rgba(0,0,0,0.3)];
+  }
+  .panel-interactive {
+    @apply panel transition-all duration-200 hover:border-sky-500/40 hover:bg-navy-850/85;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-900/40 transition-all duration-150 hover:from-sky-400 hover:to-blue-500 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/80 bg-navy-850/90 px-4 py-2.5 text-sm font-medium text-slate-200 transition-all duration-150 hover:border-sky-500/50 hover:bg-navy-800 hover:text-white active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-slate-700/80 bg-navy-950/80 px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20;
+  }
+  .label-text {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wider text-slate-400;
+  }
+  .grid-overlay {
+    background-image:
+      linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

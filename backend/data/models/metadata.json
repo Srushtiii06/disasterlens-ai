@@ -1,0 +1,2080 @@
+{
+  "trained_at": "2026-12-22T11:28:47.627168+00:00",
+  "data_source": "synthetic_gaussian",
+  "disclaimer": "These six Scikit-learn models are trained on the original notebook's 200-sample synthetic Gaussian tabular dataset (seed=42, 50 samples per class). They do not perform deep-learning satellite image classification.",
+  "dataset": {
+    "total_samples": 200,
+    "train_samples": 160,
+    "test_samples": 40,
+    "samples_per_class": 50,
+    "random_seed": 42,
+    "features": [
+      "pre_brightness",
+      "post_brightness",
+      "brightness_diff",
+      "texture_change",
+      "edge_density",
+      "area_ratio"
+    ],
+    "classes": [
+      "no_damage",
+      "minor_damage",
+      "major_damage",
+      "destroyed"
+    ],
+    "class_display": {
+      "no_damage": "No Damage",
+      "minor_damage": "Minor Damage",
+      "major_damage": "Major Damage",
+      "destroyed": "Destroyed"
+    },
+    "class_centers": {
+      "no_damage": {
+        "pre_brightness": 60.0,
+        "post_brightness": 58.0,
+        "brightness_diff": -2.0,
+        "texture_change": 0.1,
+        "edge_density": 0.2,
+        "area_ratio": 0.98
+      },
+      "minor_damage": {
+        "pre_brightness": 58.0,
+        "post_brightness": 52.0,
+        "brightness_diff": -6.0,
+        "texture_change": 0.3,
+        "edge_density": 0.35,
+        "area_ratio": 0.92
+      },
+      "major_damage": {
+        "pre_brightness": 55.0,
+        "post_brightness": 40.0,
+        "brightness_diff": -15.0,
+        "texture_change": 0.6,
+        "edge_density": 0.65,
+        "area_ratio": 0.75
+      },
+      "destroyed": {
+        "pre_brightness": 50.0,
+        "post_brightness": 25.0,
+        "brightness_diff": -25.0,
+        "texture_change": 0.9,
+        "edge_density": 0.9,
+        "area_ratio": 0.45
+      }
+    }
+  },
+  "models": [
+    {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "uses_scaling": true,
+      "accuracy": 0.975,
+      "notebook_accuracy": 0.975,
+      "precision_macro": 0.9773,
+      "recall_macro": 0.975,
+      "f1_macro": 0.9749,
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.9091,
+          "recall": 1.0,
+          "f1": 0.9524,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": null
+    },
+    {
+      "key": "naive_bayes",
+      "name": "Naive Bayes (Gaussian)",
+      "uses_scaling": false,
+      "accuracy": 0.975,
+      "notebook_accuracy": 0.975,
+      "precision_macro": 0.9773,
+      "recall_macro": 0.975,
+      "f1_macro": 0.9749,
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.9091,
+          "recall": 1.0,
+          "f1": 0.9524,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": null
+    },
+    {
+      "key": "svm_rbf",
+      "name": "SVM (RBF)",
+      "uses_scaling": true,
+      "accuracy": 0.975,
+      "notebook_accuracy": 0.975,
+      "precision_macro": 0.9773,
+      "recall_macro": 0.975,
+      "f1_macro": 0.9749,
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.9091,
+          "recall": 1.0,
+          "f1": 0.9524,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": null
+    },
+    {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "uses_scaling": false,
+      "accuracy": 0.95,
+      "notebook_accuracy": 0.95,
+      "precision_macro": 0.9583,
+      "recall_macro": 0.95,
+      "f1_macro": 0.9495,
+      "confusion_matrix": [
+        [
+          8,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": {
+        "pre_brightness": 0.0242,
+        "post_brightness": 0.3206,
+        "brightness_diff": 0.0684,
+        "texture_change": 0.195,
+        "edge_density": 0.2108,
+        "area_ratio": 0.181
+      }
+    },
+    {
+      "key": "knn",
+      "name": "k-NN (k=5)",
+      "uses_scaling": true,
+      "accuracy": 0.95,
+      "notebook_accuracy": 0.95,
+      "precision_macro": 0.9583,
+      "recall_macro": 0.95,
+      "f1_macro": 0.9495,
+      "confusion_matrix": [
+        [
+          8,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": null
+    },
+    {
+      "key": "decision_tree",
+      "name": "Decision Tree",
+      "uses_scaling": false,
+      "accuracy": 0.9,
+      "notebook_accuracy": 0.9,
+      "precision_macro": 0.9062,
+      "recall_macro": 0.9,
+      "f1_macro": 0.899,
+      "confusion_matrix": [
+        [
+          7,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "per_class": {
+        "no_damage": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7778,
+          "support": 10
+        },
+        "minor_damage": {
+          "precision": 0.75,
+          "recall": 0.9,
+          "f1": 0.8182,
+          "support": 10
+        },
+        "major_damage": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        "destroyed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      },
+      "feature_importance": {
+        "pre_brightness": 0.0,
+        "post_brightness": 0.0577,
+        "brightness_diff": 0.0,
+        "texture_change": 0.2282,
+        "edge_density": 0.3808,
+        "area_ratio": 0.3333
+      }
+    }
+  ],
+  "feature_stats": {
+    "pre_brightness": {
+      "no_damage": {
+        "mean": 59.436,
+        "std": 2.334,
+        "min": 55.101,
+        "max": 64.631
+      },
+      "minor_damage": {
+        "mean": 58.08,
+        "std": 1.934,
+        "min": 54.38,
+        "max": 63.231
+      },
+      "major_damage": {
+        "mean": 55.08,
+        "std": 2.798,
+        "min": 48.258,
+        "max": 61.114
+      },
+      "destroyed": {
+        "mean": 50.127,
+        "std": 2.41,
+        "min": 44.503,
+        "max": 55.408
+      }
+    },
+    "post_brightness": {
+      "no_damage": {
+        "mean": 58.044,
+        "std": 2.186,
+        "min": 51.451,
+        "max": 61.912
+      },
+      "minor_damage": {
+        "mean": 52.454,
+        "std": 2.461,
+        "min": 46.69,
+        "max": 57.475
+      },
+      "major_damage": {
+        "mean": 40.04,
+        "std": 2.56,
+        "min": 33.373,
+        "max": 46.433
+      },
+      "destroyed": {
+        "mean": 25.013,
+        "std": 2.457,
+        "min": 18.94,
+        "max": 29.502
+      }
+    },
+    "brightness_diff": {
+      "no_damage": {
+        "mean": -1.392,
+        "std": 3.017,
+        "min": -8.046,
+        "max": 5.473
+      },
+      "minor_damage": {
+        "mean": -5.627,
+        "std": 2.981,
+        "min": -11.499,
+        "max": 1.898
+      },
+      "major_damage": {
+        "mean": -15.04,
+        "std": 4.096,
+        "min": -22.896,
+        "max": -7.442
+      },
+      "destroyed": {
+        "mean": -25.114,
+        "std": 3.461,
+        "min": -32.874,
+        "max": -16.692
+      }
+    },
+    "texture_change": {
+      "no_damage": {
+        "mean": 0.108,
+        "std": 0.089,
+        "min": -0.051,
+        "max": 0.372
+      },
+      "minor_damage": {
+        "mean": 0.294,
+        "std": 0.107,
+        "min": 0.07,
+        "max": 0.608
+      },
+      "major_damage": {
+        "mean": 0.614,
+        "std": 0.098,
+        "min": 0.434,
+        "max": 0.863
+      },
+      "destroyed": {
+        "mean": 0.899,
+        "std": 0.093,
+        "min": 0.615,
+        "max": 1.108
+      }
+    },
+    "edge_density": {
+      "no_damage": {
+        "mean": 0.212,
+        "std": 0.087,
+        "min": 0.038,
+        "max": 0.508
+      },
+      "minor_damage": {
+        "mean": 0.329,
+        "std": 0.072,
+        "min": 0.152,
+        "max": 0.503
+      },
+      "major_damage": {
+        "mean": 0.66,
+        "std": 0.074,
+        "min": 0.531,
+        "max": 0.846
+      },
+      "destroyed": {
+        "mean": 0.92,
+        "std": 0.083,
+        "min": 0.668,
+        "max": 1.092
+      }
+    },
+    "area_ratio": {
+      "no_damage": {
+        "mean": 0.979,
+        "std": 0.065,
+        "min": 0.786,
+        "max": 1.108
+      },
+      "minor_damage": {
+        "mean": 0.922,
+        "std": 0.056,
+        "min": 0.787,
+        "max": 1.056
+      },
+      "major_damage": {
+        "mean": 0.77,
+        "std": 0.057,
+        "min": 0.659,
+        "max": 0.902
+      },
+      "destroyed": {
+        "mean": 0.448,
+        "std": 0.07,
+        "min": 0.3,
+        "max": 0.596
+      }
+    }
+  },
+  "correlation_matrix": {
+    "columns": [
+      "pre_brightness",
+      "post_brightness",
+      "brightness_diff",
+      "texture_change",
+      "edge_density",
+      "area_ratio"
+    ],
+    "values": [
+      [
+        1.0,
+        0.816,
+        0.642,
+        -0.755,
+        -0.768,
+        0.8
+      ],
+      [
+        0.816,
+        1.0,
+        0.967,
+        -0.93,
+        -0.948,
+        0.936
+      ],
+      [
+        0.642,
+        0.967,
+        1.0,
+        -0.9,
+        -0.919,
+        0.889
+      ],
+      [
+        -0.755,
+        -0.93,
+        -0.9,
+        1.0,
+        0.918,
+        -0.895
+      ],
+      [
+        -0.768,
+        -0.948,
+        -0.919,
+        0.918,
+        1.0,
+        -0.887
+      ],
+      [
+        0.8,
+        0.936,
+        0.889,
+        -0.895,
+        -0.887,
+        1.0
+      ]
+    ]
+  },
+  "scatter_points": [
+    {
+      "brightness_diff": -2.432,
+      "edge_density": 0.229,
+      "texture_change": 0.125,
+      "area_ratio": 0.904,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -2.617,
+      "edge_density": 0.245,
+      "texture_change": 0.135,
+      "area_ratio": 1.035,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -5.312,
+      "edge_density": 0.287,
+      "texture_change": 0.032,
+      "area_ratio": 1.107,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -4.278,
+      "edge_density": 0.284,
+      "texture_change": 0.123,
+      "area_ratio": 1.042,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 1.163,
+      "edge_density": 0.09,
+      "texture_change": 0.129,
+      "area_ratio": 0.889,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 0.914,
+      "edge_density": 0.125,
+      "texture_change": 0.029,
+      "area_ratio": 0.951,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -8.046,
+      "edge_density": 0.241,
+      "texture_change": 0.287,
+      "area_ratio": 1.056,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -4.692,
+      "edge_density": 0.241,
+      "texture_change": 0.147,
+      "area_ratio": 0.938,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 0.002,
+      "edge_density": 0.241,
+      "texture_change": -0.019,
+      "area_ratio": 1.007,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.918,
+      "edge_density": 0.508,
+      "texture_change": 0.166,
+      "area_ratio": 1.026,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -2.039,
+      "edge_density": 0.246,
+      "texture_change": 0.003,
+      "area_ratio": 0.924,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -1.3,
+      "edge_density": 0.291,
+      "texture_change": 0.179,
+      "area_ratio": 0.976,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -5.371,
+      "edge_density": 0.276,
+      "texture_change": 0.216,
+      "area_ratio": 0.786,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.207,
+      "edge_density": 0.252,
+      "texture_change": 0.018,
+      "area_ratio": 0.919,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 4.344,
+      "edge_density": 0.175,
+      "texture_change": 0.196,
+      "area_ratio": 0.965,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 2.796,
+      "edge_density": 0.261,
+      "texture_change": 0.141,
+      "area_ratio": 0.905,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 0.352,
+      "edge_density": 0.138,
+      "texture_change": 0.182,
+      "area_ratio": 1.078,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.277,
+      "edge_density": 0.181,
+      "texture_change": 0.29,
+      "area_ratio": 0.894,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 1.174,
+      "edge_density": 0.161,
+      "texture_change": 0.075,
+      "area_ratio": 0.954,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.082,
+      "edge_density": 0.207,
+      "texture_change": 0.025,
+      "area_ratio": 0.988,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -4.761,
+      "edge_density": 0.385,
+      "texture_change": 0.011,
+      "area_ratio": 1.066,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 2.41,
+      "edge_density": 0.051,
+      "texture_change": 0.018,
+      "area_ratio": 0.894,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -2.258,
+      "edge_density": 0.255,
+      "texture_change": 0.092,
+      "area_ratio": 1.05,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 5.473,
+      "edge_density": 0.071,
+      "texture_change": 0.134,
+      "area_ratio": 0.981,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -7.188,
+      "edge_density": 0.162,
+      "texture_change": 0.128,
+      "area_ratio": 0.921,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.223,
+      "edge_density": 0.287,
+      "texture_change": 0.183,
+      "area_ratio": 1.008,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 1.095,
+      "edge_density": 0.205,
+      "texture_change": 0.101,
+      "area_ratio": 0.992,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.687,
+      "edge_density": 0.114,
+      "texture_change": 0.245,
+      "area_ratio": 0.944,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.269,
+      "edge_density": 0.143,
+      "texture_change": 0.074,
+      "area_ratio": 0.984,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -6.24,
+      "edge_density": 0.254,
+      "texture_change": 0.372,
+      "area_ratio": 0.957,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -1.045,
+      "edge_density": 0.142,
+      "texture_change": 0.163,
+      "area_ratio": 0.987,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -5.738,
+      "edge_density": 0.217,
+      "texture_change": 0.014,
+      "area_ratio": 1.02,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 1.728,
+      "edge_density": 0.204,
+      "texture_change": -0.007,
+      "area_ratio": 1.075,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.651,
+      "edge_density": 0.148,
+      "texture_change": 0.148,
+      "area_ratio": 0.906,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -6.078,
+      "edge_density": 0.372,
+      "texture_change": 0.078,
+      "area_ratio": 1.108,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.202,
+      "edge_density": 0.251,
+      "texture_change": 0.171,
+      "area_ratio": 0.863,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.234,
+      "edge_density": 0.038,
+      "texture_change": 0.147,
+      "area_ratio": 0.971,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 3.721,
+      "edge_density": 0.215,
+      "texture_change": 0.093,
+      "area_ratio": 1.015,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.004,
+      "edge_density": 0.147,
+      "texture_change": 0.015,
+      "area_ratio": 0.997,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -1.209,
+      "edge_density": 0.268,
+      "texture_change": -0.051,
+      "area_ratio": 0.943,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.603,
+      "edge_density": 0.137,
+      "texture_change": 0.055,
+      "area_ratio": 0.968,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.007,
+      "edge_density": 0.191,
+      "texture_change": 0.186,
+      "area_ratio": 0.95,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.466,
+      "edge_density": 0.24,
+      "texture_change": 0.121,
+      "area_ratio": 0.945,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -2.066,
+      "edge_density": 0.269,
+      "texture_change": -0.025,
+      "area_ratio": 1.031,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 0.716,
+      "edge_density": 0.104,
+      "texture_change": 0.117,
+      "area_ratio": 1.001,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.859,
+      "edge_density": 0.173,
+      "texture_change": 0.139,
+      "area_ratio": 0.938,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -0.108,
+      "edge_density": 0.162,
+      "texture_change": 0.012,
+      "area_ratio": 1.034,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.99,
+      "edge_density": 0.148,
+      "texture_change": 0.115,
+      "area_ratio": 0.998,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -2.846,
+      "edge_density": 0.341,
+      "texture_change": 0.106,
+      "area_ratio": 1.029,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": 1.821,
+      "edge_density": 0.232,
+      "texture_change": -0.014,
+      "area_ratio": 1.018,
+      "damage_class": "no_damage"
+    },
+    {
+      "brightness_diff": -3.15,
+      "edge_density": 0.424,
+      "texture_change": 0.294,
+      "area_ratio": 0.925,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -0.911,
+      "edge_density": 0.503,
+      "texture_change": 0.396,
+      "area_ratio": 0.911,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.724,
+      "edge_density": 0.238,
+      "texture_change": 0.201,
+      "area_ratio": 0.99,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.926,
+      "edge_density": 0.395,
+      "texture_change": 0.35,
+      "area_ratio": 0.935,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.995,
+      "edge_density": 0.298,
+      "texture_change": 0.247,
+      "area_ratio": 0.94,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -8.8,
+      "edge_density": 0.311,
+      "texture_change": 0.221,
+      "area_ratio": 0.895,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -9.24,
+      "edge_density": 0.303,
+      "texture_change": 0.289,
+      "area_ratio": 0.891,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.243,
+      "edge_density": 0.281,
+      "texture_change": 0.196,
+      "area_ratio": 0.894,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.561,
+      "edge_density": 0.354,
+      "texture_change": 0.245,
+      "area_ratio": 0.944,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.563,
+      "edge_density": 0.284,
+      "texture_change": 0.18,
+      "area_ratio": 0.895,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -4.157,
+      "edge_density": 0.372,
+      "texture_change": 0.496,
+      "area_ratio": 0.937,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -4.915,
+      "edge_density": 0.346,
+      "texture_change": 0.304,
+      "area_ratio": 1.045,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -8.335,
+      "edge_density": 0.331,
+      "texture_change": 0.23,
+      "area_ratio": 0.972,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.029,
+      "edge_density": 0.277,
+      "texture_change": 0.321,
+      "area_ratio": 0.9,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.538,
+      "edge_density": 0.304,
+      "texture_change": 0.289,
+      "area_ratio": 0.992,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.056,
+      "edge_density": 0.41,
+      "texture_change": 0.278,
+      "area_ratio": 0.896,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.145,
+      "edge_density": 0.39,
+      "texture_change": 0.361,
+      "area_ratio": 0.798,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.193,
+      "edge_density": 0.272,
+      "texture_change": 0.376,
+      "area_ratio": 0.86,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.566,
+      "edge_density": 0.358,
+      "texture_change": 0.247,
+      "area_ratio": 0.808,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.607,
+      "edge_density": 0.41,
+      "texture_change": 0.242,
+      "area_ratio": 0.899,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.181,
+      "edge_density": 0.216,
+      "texture_change": 0.272,
+      "area_ratio": 0.921,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.243,
+      "edge_density": 0.393,
+      "texture_change": 0.07,
+      "area_ratio": 1.021,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -0.327,
+      "edge_density": 0.297,
+      "texture_change": 0.148,
+      "area_ratio": 0.94,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -8.833,
+      "edge_density": 0.396,
+      "texture_change": 0.437,
+      "area_ratio": 0.907,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": 1.898,
+      "edge_density": 0.289,
+      "texture_change": 0.464,
+      "area_ratio": 0.97,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -4.883,
+      "edge_density": 0.206,
+      "texture_change": 0.275,
+      "area_ratio": 0.787,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.714,
+      "edge_density": 0.22,
+      "texture_change": 0.358,
+      "area_ratio": 0.934,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.521,
+      "edge_density": 0.354,
+      "texture_change": 0.331,
+      "area_ratio": 0.966,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -2.086,
+      "edge_density": 0.371,
+      "texture_change": 0.608,
+      "area_ratio": 0.831,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -9.592,
+      "edge_density": 0.278,
+      "texture_change": 0.412,
+      "area_ratio": 0.989,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -8.069,
+      "edge_density": 0.401,
+      "texture_change": 0.287,
+      "area_ratio": 0.94,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.255,
+      "edge_density": 0.217,
+      "texture_change": 0.204,
+      "area_ratio": 0.895,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -11.499,
+      "edge_density": 0.345,
+      "texture_change": 0.139,
+      "area_ratio": 0.958,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.621,
+      "edge_density": 0.253,
+      "texture_change": 0.32,
+      "area_ratio": 1.056,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -10.336,
+      "edge_density": 0.298,
+      "texture_change": 0.224,
+      "area_ratio": 0.931,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.256,
+      "edge_density": 0.354,
+      "texture_change": 0.158,
+      "area_ratio": 0.935,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -3.082,
+      "edge_density": 0.281,
+      "texture_change": 0.235,
+      "area_ratio": 0.892,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -0.506,
+      "edge_density": 0.319,
+      "texture_change": 0.192,
+      "area_ratio": 0.869,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -4.656,
+      "edge_density": 0.431,
+      "texture_change": 0.469,
+      "area_ratio": 0.97,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.033,
+      "edge_density": 0.304,
+      "texture_change": 0.388,
+      "area_ratio": 0.869,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.19,
+      "edge_density": 0.417,
+      "texture_change": 0.299,
+      "area_ratio": 0.924,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -5.379,
+      "edge_density": 0.26,
+      "texture_change": 0.448,
+      "area_ratio": 0.891,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -9.913,
+      "edge_density": 0.392,
+      "texture_change": 0.308,
+      "area_ratio": 0.949,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -0.154,
+      "edge_density": 0.465,
+      "texture_change": 0.214,
+      "area_ratio": 0.94,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -1.874,
+      "edge_density": 0.152,
+      "texture_change": 0.452,
+      "area_ratio": 0.982,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -7.753,
+      "edge_density": 0.286,
+      "texture_change": 0.354,
+      "area_ratio": 0.889,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -6.663,
+      "edge_density": 0.396,
+      "texture_change": 0.196,
+      "area_ratio": 0.904,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": 0.903,
+      "edge_density": 0.334,
+      "texture_change": 0.281,
+      "area_ratio": 0.861,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -4.49,
+      "edge_density": 0.38,
+      "texture_change": 0.212,
+      "area_ratio": 0.893,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -2.372,
+      "edge_density": 0.302,
+      "texture_change": 0.162,
+      "area_ratio": 0.943,
+      "damage_class": "minor_damage"
+    },
+    {
+      "brightness_diff": -12.27,
+      "edge_density": 0.725,
+      "texture_change": 0.508,
+      "area_ratio": 0.713,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.878,
+      "edge_density": 0.609,
+      "texture_change": 0.465,
+      "area_ratio": 0.717,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -17.846,
+      "edge_density": 0.658,
+      "texture_change": 0.502,
+      "area_ratio": 0.712,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -21.155,
+      "edge_density": 0.613,
+      "texture_change": 0.705,
+      "area_ratio": 0.821,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.6,
+      "edge_density": 0.615,
+      "texture_change": 0.505,
+      "area_ratio": 0.835,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -19.544,
+      "edge_density": 0.625,
+      "texture_change": 0.863,
+      "area_ratio": 0.716,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -13.031,
+      "edge_density": 0.668,
+      "texture_change": 0.649,
+      "area_ratio": 0.7,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -11.949,
+      "edge_density": 0.612,
+      "texture_change": 0.618,
+      "area_ratio": 0.778,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -10.058,
+      "edge_density": 0.75,
+      "texture_change": 0.514,
+      "area_ratio": 0.717,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -19.101,
+      "edge_density": 0.578,
+      "texture_change": 0.67,
+      "area_ratio": 0.788,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -18.07,
+      "edge_density": 0.635,
+      "texture_change": 0.542,
+      "area_ratio": 0.762,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -16.228,
+      "edge_density": 0.615,
+      "texture_change": 0.612,
+      "area_ratio": 0.659,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.782,
+      "edge_density": 0.766,
+      "texture_change": 0.856,
+      "area_ratio": 0.843,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -13.545,
+      "edge_density": 0.666,
+      "texture_change": 0.59,
+      "area_ratio": 0.858,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -22.896,
+      "edge_density": 0.733,
+      "texture_change": 0.715,
+      "area_ratio": 0.713,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.057,
+      "edge_density": 0.531,
+      "texture_change": 0.53,
+      "area_ratio": 0.727,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.911,
+      "edge_density": 0.671,
+      "texture_change": 0.597,
+      "area_ratio": 0.767,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -13.054,
+      "edge_density": 0.721,
+      "texture_change": 0.777,
+      "area_ratio": 0.77,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -22.83,
+      "edge_density": 0.657,
+      "texture_change": 0.537,
+      "area_ratio": 0.79,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -12.831,
+      "edge_density": 0.735,
+      "texture_change": 0.781,
+      "area_ratio": 0.871,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.909,
+      "edge_density": 0.609,
+      "texture_change": 0.671,
+      "area_ratio": 0.739,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -21.362,
+      "edge_density": 0.763,
+      "texture_change": 0.544,
+      "area_ratio": 0.702,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -20.562,
+      "edge_density": 0.834,
+      "texture_change": 0.663,
+      "area_ratio": 0.667,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -19.292,
+      "edge_density": 0.621,
+      "texture_change": 0.697,
+      "area_ratio": 0.706,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -22.502,
+      "edge_density": 0.614,
+      "texture_change": 0.662,
+      "area_ratio": 0.748,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.667,
+      "edge_density": 0.766,
+      "texture_change": 0.443,
+      "area_ratio": 0.858,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.302,
+      "edge_density": 0.776,
+      "texture_change": 0.527,
+      "area_ratio": 0.719,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -10.305,
+      "edge_density": 0.608,
+      "texture_change": 0.575,
+      "area_ratio": 0.763,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -12.8,
+      "edge_density": 0.616,
+      "texture_change": 0.593,
+      "area_ratio": 0.749,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -14.557,
+      "edge_density": 0.627,
+      "texture_change": 0.662,
+      "area_ratio": 0.821,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -8.965,
+      "edge_density": 0.542,
+      "texture_change": 0.618,
+      "area_ratio": 0.902,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -21.647,
+      "edge_density": 0.577,
+      "texture_change": 0.466,
+      "area_ratio": 0.718,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.916,
+      "edge_density": 0.57,
+      "texture_change": 0.638,
+      "area_ratio": 0.721,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -12.709,
+      "edge_density": 0.589,
+      "texture_change": 0.661,
+      "area_ratio": 0.813,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.525,
+      "edge_density": 0.647,
+      "texture_change": 0.656,
+      "area_ratio": 0.791,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.08,
+      "edge_density": 0.669,
+      "texture_change": 0.708,
+      "area_ratio": 0.861,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -17.659,
+      "edge_density": 0.774,
+      "texture_change": 0.683,
+      "area_ratio": 0.785,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -16.12,
+      "edge_density": 0.57,
+      "texture_change": 0.646,
+      "area_ratio": 0.728,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.998,
+      "edge_density": 0.729,
+      "texture_change": 0.593,
+      "area_ratio": 0.785,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -10.652,
+      "edge_density": 0.633,
+      "texture_change": 0.434,
+      "area_ratio": 0.817,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.063,
+      "edge_density": 0.646,
+      "texture_change": 0.643,
+      "area_ratio": 0.799,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -16.274,
+      "edge_density": 0.704,
+      "texture_change": 0.621,
+      "area_ratio": 0.78,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -17.054,
+      "edge_density": 0.56,
+      "texture_change": 0.627,
+      "area_ratio": 0.814,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -9.702,
+      "edge_density": 0.681,
+      "texture_change": 0.472,
+      "area_ratio": 0.82,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -12.903,
+      "edge_density": 0.663,
+      "texture_change": 0.492,
+      "area_ratio": 0.833,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -15.092,
+      "edge_density": 0.689,
+      "texture_change": 0.705,
+      "area_ratio": 0.789,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -7.442,
+      "edge_density": 0.673,
+      "texture_change": 0.596,
+      "area_ratio": 0.74,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -17.992,
+      "edge_density": 0.846,
+      "texture_change": 0.668,
+      "area_ratio": 0.759,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -12.113,
+      "edge_density": 0.599,
+      "texture_change": 0.603,
+      "area_ratio": 0.822,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -17.203,
+      "edge_density": 0.608,
+      "texture_change": 0.603,
+      "area_ratio": 0.701,
+      "damage_class": "major_damage"
+    },
+    {
+      "brightness_diff": -26.525,
+      "edge_density": 0.98,
+      "texture_change": 0.837,
+      "area_ratio": 0.391,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.137,
+      "edge_density": 0.668,
+      "texture_change": 0.94,
+      "area_ratio": 0.321,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -28.201,
+      "edge_density": 1.067,
+      "texture_change": 0.949,
+      "area_ratio": 0.412,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.587,
+      "edge_density": 0.889,
+      "texture_change": 0.926,
+      "area_ratio": 0.371,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -25.683,
+      "edge_density": 0.989,
+      "texture_change": 0.845,
+      "area_ratio": 0.549,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -22.323,
+      "edge_density": 0.817,
+      "texture_change": 0.833,
+      "area_ratio": 0.511,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -20.744,
+      "edge_density": 0.949,
+      "texture_change": 0.897,
+      "area_ratio": 0.409,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -25.724,
+      "edge_density": 0.816,
+      "texture_change": 1.017,
+      "area_ratio": 0.585,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -25.189,
+      "edge_density": 0.85,
+      "texture_change": 0.954,
+      "area_ratio": 0.509,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -29.289,
+      "edge_density": 1.053,
+      "texture_change": 0.863,
+      "area_ratio": 0.431,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -22.624,
+      "edge_density": 0.885,
+      "texture_change": 0.977,
+      "area_ratio": 0.3,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -22.225,
+      "edge_density": 0.917,
+      "texture_change": 0.615,
+      "area_ratio": 0.587,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -25.132,
+      "edge_density": 0.97,
+      "texture_change": 1.015,
+      "area_ratio": 0.367,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -27.171,
+      "edge_density": 0.94,
+      "texture_change": 0.726,
+      "area_ratio": 0.351,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.986,
+      "edge_density": 0.912,
+      "texture_change": 0.864,
+      "area_ratio": 0.511,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -22.097,
+      "edge_density": 0.929,
+      "texture_change": 0.788,
+      "area_ratio": 0.596,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -28.211,
+      "edge_density": 1.092,
+      "texture_change": 0.771,
+      "area_ratio": 0.533,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -20.964,
+      "edge_density": 0.895,
+      "texture_change": 1.016,
+      "area_ratio": 0.484,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.984,
+      "edge_density": 0.916,
+      "texture_change": 0.853,
+      "area_ratio": 0.486,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -29.062,
+      "edge_density": 0.984,
+      "texture_change": 0.935,
+      "area_ratio": 0.501,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -27.364,
+      "edge_density": 0.988,
+      "texture_change": 0.895,
+      "area_ratio": 0.496,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.136,
+      "edge_density": 0.995,
+      "texture_change": 0.948,
+      "area_ratio": 0.467,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.231,
+      "edge_density": 0.951,
+      "texture_change": 0.908,
+      "area_ratio": 0.456,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.881,
+      "edge_density": 0.809,
+      "texture_change": 0.772,
+      "area_ratio": 0.446,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -29.103,
+      "edge_density": 1.031,
+      "texture_change": 1.0,
+      "area_ratio": 0.405,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -25.916,
+      "edge_density": 0.808,
+      "texture_change": 0.851,
+      "area_ratio": 0.433,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.733,
+      "edge_density": 0.924,
+      "texture_change": 0.744,
+      "area_ratio": 0.348,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -32.003,
+      "edge_density": 0.84,
+      "texture_change": 0.857,
+      "area_ratio": 0.444,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -32.874,
+      "edge_density": 0.895,
+      "texture_change": 1.05,
+      "area_ratio": 0.391,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -22.935,
+      "edge_density": 0.926,
+      "texture_change": 0.985,
+      "area_ratio": 0.384,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -21.648,
+      "edge_density": 0.926,
+      "texture_change": 0.865,
+      "area_ratio": 0.461,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -28.639,
+      "edge_density": 0.934,
+      "texture_change": 0.865,
+      "area_ratio": 0.534,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.797,
+      "edge_density": 1.029,
+      "texture_change": 0.868,
+      "area_ratio": 0.505,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -19.622,
+      "edge_density": 0.936,
+      "texture_change": 1.108,
+      "area_ratio": 0.356,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -26.109,
+      "edge_density": 0.88,
+      "texture_change": 0.938,
+      "area_ratio": 0.391,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -26.641,
+      "edge_density": 0.977,
+      "texture_change": 0.943,
+      "area_ratio": 0.506,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -18.688,
+      "edge_density": 0.995,
+      "texture_change": 1.003,
+      "area_ratio": 0.391,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.577,
+      "edge_density": 0.802,
+      "texture_change": 0.924,
+      "area_ratio": 0.437,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -26.162,
+      "edge_density": 0.948,
+      "texture_change": 0.874,
+      "area_ratio": 0.483,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.523,
+      "edge_density": 0.956,
+      "texture_change": 0.88,
+      "area_ratio": 0.392,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -21.278,
+      "edge_density": 0.876,
+      "texture_change": 0.893,
+      "area_ratio": 0.456,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -32.285,
+      "edge_density": 1.01,
+      "texture_change": 0.896,
+      "area_ratio": 0.37,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -27.243,
+      "edge_density": 0.888,
+      "texture_change": 0.973,
+      "area_ratio": 0.414,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -26.457,
+      "edge_density": 0.91,
+      "texture_change": 0.905,
+      "area_ratio": 0.469,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -32.121,
+      "edge_density": 0.886,
+      "texture_change": 0.973,
+      "area_ratio": 0.354,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -23.028,
+      "edge_density": 0.901,
+      "texture_change": 0.892,
+      "area_ratio": 0.476,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -16.692,
+      "edge_density": 0.812,
+      "texture_change": 0.908,
+      "area_ratio": 0.449,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -21.668,
+      "edge_density": 0.785,
+      "texture_change": 0.7,
+      "area_ratio": 0.483,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -26.314,
+      "edge_density": 1.028,
+      "texture_change": 0.992,
+      "area_ratio": 0.463,
+      "damage_class": "destroyed"
+    },
+    {
+      "brightness_diff": -24.177,
+      "edge_density": 0.832,
+      "texture_change": 0.935,
+      "area_ratio": 0.532,
+      "damage_class": "destroyed"
+    }
+  ]
+}

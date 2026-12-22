@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# Local runtime data (keep trained models optional; auto-trained on startup/build)
+backend/data/disasterlens.db
+backend/data/disasterlens.db-*
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vercel/
