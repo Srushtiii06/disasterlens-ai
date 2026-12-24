@@ -96,7 +96,7 @@ export function Sidebar({
               }}
               className={`group flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-all duration-150 ${
                 active
-                  ? 'border border-sky-500/35 bg-gradient-to-r from-sky-500/18 to-blue-600/10 text-white shadow-sm'
+                  ? 'border border-sky-400/50 bg-gradient-to-r from-sky-500/20 to-blue-600/15 text-white shadow-[0_0_18px_rgba(14,165,233,0.18)]'
                   : 'border border-transparent text-slate-400 hover:bg-navy-850/90 hover:text-slate-100'
               }`}
             >
